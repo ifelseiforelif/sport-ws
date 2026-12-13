@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="World of Sports — досліджуйте види спорту, історії атлетів і силу руху.">
+  <meta name="theme-color" content="#101114">
+  <title>World of Sports — Push Your Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти до контенту</a>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="World of Sports — на головну">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>WORLD<span> / </span>SPORTS</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Головна навігація">
+        <a class="nav-link active" href="#top">Головна</a>
+        <a class="nav-link" href="#sports">Види спорту</a>
+        <a class="nav-link" href="#about">Про спорт</a>
+        <a class="nav-link" href="#gallery">Галерея</a>
+      </nav>
+
+      <a class="nav-cta" href="#sports">
+        <span>Explore</span>
+        <span class="nav-cta-icon" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img id="hero-image" src="images/hero.jpg" alt="">
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span>01</span> The movement issue</p>
+        <h1 id="hero-title">
+          <span>Push</span>
+          <span>Your Limits</span>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-lead">Тисяча дисциплін. Один спільний імпульс — рухатися вперед, долати межі та відчувати силу кожного руху.</p>
+          <a class="button button-primary" href="#sports">
+            <span>Explore sports</span>
+            <span class="button-arrow" aria-hidden="true">↘</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-index" aria-hidden="true">
+        <span>2026</span>
+        <strong>SPORTS</strong>
+      </div>
+      <a class="scroll-cue" href="#sports" aria-label="Прокрутити до видів спорту">
+        <span>Scroll</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="sports section" id="sports" aria-labelledby="sports-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span>02</span> Choose your energy</p>
+            <h2 id="sports-title">World in <em>Motion</em></h2>
+          </div>
+          <p class="section-intro">Від точності до швидкості — обери дисципліну, яка розкриває найкраще в тобі.</p>
+        </div>
+
+        <div class="sports-grid">
+          <article class="sport-card sport-card-wide reveal">
+            <img src="images/football.jpg" alt="Футболіст веде м'яч на поле">
+            <span class="card-number">01</span>
+            <div class="card-content">
+              <p>Team / Power</p>
+              <h3>Football</h3>
+              <span class="card-description">Гра ритму, тактики та єдності команди.</span>
+              <a href="#featured" aria-label="Дізнатися більше про футбол">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/basketball.jpg" alt="Баскетболіст тримає м'яч на майданчику">
+            <span class="card-number">02</span>
+            <div class="card-content">
+              <p>Air / Focus</p>
+              <h3>Basketball</h3>
+              <span class="card-description">Спринт, стрибок і точний ритм гри.</span>
+              <a href="#featured" aria-label="Дізнатися більше про баскетбол">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/tennis.jpg" alt="Тенісистка під час гри">
+            <span class="card-number">03</span>
+            <div class="card-content">
+              <p>Precision / Speed</p>
+              <h3>Tennis</h3>
+              <span class="card-description">Миттєва реакція і майстерність у кожному ударі.</span>
+              <a href="#featured" aria-label="Дізнатися більше про теніс">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/boxing.jpg" alt="Боксер у ринглітурі під час тренування">
+            <span class="card-number">04</span>
+            <div class="card-content">
+              <p>Fight / Grit</p>
+              <h3>Boxing</h3>
+              <span class="card-description">Воля, дистанція й абсолютна концентрація.</span>
+              <a href="#featured" aria-label="Дізнатися більше про бокс">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card sport-card-tall reveal">
+            <img src="images/swimming.jpg" alt="Плавець у басейні під водою">
+            <span class="card-number">05</span>
+            <div class="card-content">
+              <p>Water / Flow</p>
+              <h3>Swimming</h3>
+              <span class="card-description">Техніка і спокій у русі крізь воду.</span>
+              <a href="#featured" aria-label="Дізнатися більше про плавання">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/running.jpg" alt="Бігун у швидкому темпі на доріжці">
+            <span class="card-number">06</span>
+            <div class="card-content">
+              <p>Endurance / Drive</p>
+              <h3>Running</h3>
+              <span class="card-description">Ритм серця, який веде вперед ще дальше.</span>
+              <a href="#featured" aria-label="Дізнатися більше про біг">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/cycling.jpg" alt="Велосипедистка їде гірським маршрутом">
+            <span class="card-number">07</span>
+            <div class="card-content">
+              <p>Road / Freedom</p>
+              <h3>Cycling</h3>
+              <span class="card-description">Швидкість і свобода за кожним поворотом.</span>
+              <a href="#featured" aria-label="Дізнатися більше про велоспорт">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/volleyball.jpg" alt="Волейболістка грає у м'яча над сеткою">
+            <span class="card-number">08</span>
+            <div class="card-content">
+              <p>Team / Height</p>
+              <h3>Volleyball</h3>
+              <span class="card-description">Синхронність руху та вибухова атака.</span>
+              <a href="#featured" aria-label="Дізнатися більше про волейбол">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card reveal">
+            <img src="images/gymnastics.jpg" alt="Спортсменка під час гімнастичного тренування">
+            <span class="card-number">09</span>
+            <div class="card-content">
+              <p>Balance / Art</p>
+              <h3>Gymnastics</h3>
+              <span class="card-description">Контроль, грація й сила в одному рухі.</span>
+              <a href="#featured" aria-label="Дізнатися більше про гімнастику">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+
+          <article class="sport-card sport-card-accent reveal">
+            <img src="images/extreme.jpg" alt="Альпініст у горному екстремальному маршруті">
+            <span class="card-number">10</span>
+            <div class="card-content">
+              <p>Risk / Adrenaline</p>
+              <h3>Extreme</h3>
+              <span class="card-description">Там, де межа стає лише початком.</span>
+              <a href="#featured" aria-label="Дізнатися більше про екстремальні види спорту">Discover more <b aria-hidden="true">↗</b></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured" id="featured" aria-labelledby="featured-title">
+      <div class="featured-media">
+        <img src="images/featured.jpg" alt="Бігунка долає дорогу на відкритій трасі">
+      </div>
+      <div class="featured-shade"></div>
+      <div class="featured-content container">
+        <p class="eyebrow eyebrow-light reveal"><span>03</span> Featured discipline</p>
+        <h2 id="featured-title" class="reveal">Running <em>Culture</em></h2>
+        <div class="featured-info reveal">
+          <p>Біг — найдавніша й найпростіша форма руху. Він перетворився на міжнародну культуру людей, які знаходять у ритмі кроків силу, баланс і нові горизонти.</p>
+          <dl>
+            <div><dt>42.195</dt><dd>KM Marathon</dd></div>
+            <div><dt>01:59</dt><dd>Hour barrier</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="featured-line" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats" id="about" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="stats-heading reveal">
+          <p class="eyebrow"><span>04</span> Sport by numbers</p>
+          <h2 id="stats-title">One world.<br><em>Endless motion.</em></h2>
+        </div>
+        <div class="stats-grid">
+          <article class="stat reveal">
+            <strong><span class="counter" data-target="200">0</span><sup>+</sup></strong>
+            <p>Спортивних дисциплін</p>
+          </article>
+          <article class="stat reveal">
+            <strong><span class="counter" data-target="8">0</span><sup>+</sup></strong>
+            <p>Мільярдів людей у світі</p>
+          </article>
+          <article class="stat reveal">
+            <strong><span class="counter" data-target="100">0</span><sup>+</sup></strong>
+            <p>Років спортивної історії</p>
+          </article>
+          <article class="stat reveal">
+            <strong><span class="counter" data-target="365">0</span></strong>
+            <p>Днів руху щороку</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span>05</span> Captured motion</p>
+            <h2 id="gallery-title">The visual <em>pulse</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-large reveal" type="button" data-lightbox="images/gallery-1.jpg" aria-label="Відкрити світлину: стадіонний забіг">
+            <img src="images/gallery-1.jpg" alt="Атлети на стадіонній доріжці">
+            <span>Track <b>01</b></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="images/gallery-2.jpg" aria-label="Відкрити світлину: тренування у залі">
+            <img src="images/gallery-2.jpg" alt="Спортсменка під час тренування">
+            <span>Training <b>02</b></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="images/gallery-3.jpg" aria-label="Відкрити світлину: баскетбол">
+            <img src="images/gallery-3.jpg" alt="Баскетбольна подія в залі">
+            <span>Courtside <b>03</b></span>
+          </button>
+          <button class="gallery-item gallery-item-wide reveal" type="button" data-lightbox="images/gallery-4.jpg" aria-label="Відкрити світлину: силове тренування">
+            <img src="images/gallery-4.jpg" alt="Спортсмен під час силового тренування">
+            <span>Strength <b>04</b></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="images/gallery-5.jpg" aria-label="Відкрити світлину: тренажерний зал">
+            <img src="images/gallery-5.jpg" alt="Тренування у сучасному спортзалі">
+            <span>Power <b>05</b></span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#top" aria-label="World of Sports — на головну">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>WORLD<span> / </span>SPORTS</span>
+        </a>
+        <p>Move beyond.<br>Live in motion.</p>
+      </div>
+      <div class="footer-bottom">
+        <nav aria-label="Навігація у підвалі">
+          <a href="#top">Головна</a>
+          <a href="#sports">Види спорту</a>
+          <a href="#about">Про спорт</a>
+          <a href="#gallery">Галерея</a>
+        </nav>
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
+        </div>
+        <p>© 2026 World of Sports</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Перегляд фотографії" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Закрити перегляд">×</button>
+    <img class="lightbox-image" src="" alt="">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
